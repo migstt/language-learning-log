@@ -17,10 +17,10 @@ week-2.ext
 
 ## 🎯 Goals
 
-- [ ] Build strong foundations across multiple programming languages  
-- [ ] Document progress in a consistent weekly format  
-- [ ] Reinforce learning with exercises and projects  
-- [ ] Maintain a long-term reference and portfolio 
+- Build strong foundations across multiple programming languages  
+- Document progress in a consistent weekly format  
+- Reinforce learning with exercises and projects  
+- Maintain a long-term reference and portfolio 
 
 ## 📝 Notes
 
